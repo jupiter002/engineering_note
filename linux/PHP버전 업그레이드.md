@@ -9,7 +9,17 @@
    - 모듈 목록: `~/php72_modules.txt`
    - 설치 패키지 목록: `~/php72_rpms.txt`
    - 설정: `/etc/php.ini` → `/etc/php.ini.bak72`, `/etc/php.d` → `/etc/php.d.bak72`, `/etc/php-fpm.d` → `/etc/php-fpm.d.bak72`
-2. EPEL 및 Remi 저장소 추가
+
+```bash
+php -v
+php -m > ~/php72_modules.txt
+rpm -qa | grep php > ~/php72_rpms.txt
+cp -a /etc/php.ini /etc/php.ini.bak72
+cp -a /etc/php.d /etc/php.d.bak72
+cp -a /etc/php-fpm.d /etc/php-fpm.d.bak72 2>/dev/null
+```
+
+1. EPEL 및 Remi 저장소 추가
 ```
    dnf install -y epel-release
    dnf install -y https://rpms.remirepo.net/enterprise/remi-release-8.rpm
