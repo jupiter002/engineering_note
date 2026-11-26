@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "851dfc384e0cc27c",
+        "id": "dbea2fe36b89a73f",
         "type": "tabs",
         "children": [
           {
-            "id": "47c1096a1813f91a",
+            "id": "dd9a49f4316f6262",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "서울의료원.md",
-                "bFile": "서울의료원.md",
-                "aRef": ""
+                "file": "linux/okta서버 장애 대응 및 SSH키 로그인 설정.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: 서울의료원  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "okta서버 장애 대응 및 SSH키 로그인 설정"
             }
           }
         ]
@@ -168,7 +168,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 595.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -182,15 +182,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47c1096a1813f91a",
+  "active": "dd9a49f4316f6262",
   "lastOpenFiles": [
+    "linux/PHP버전 업그레이드.md",
+    "2026-10-28-chmod-000-opcache.md",
     "무제 1.canvas",
     "2026-11-15.md",
     "linux/okta서버 장애 대응 및 SSH키 로그인 설정.md",
     "phpmyadmin.md",
     "Tomcat 운영.md",
     "SSH 키 관리.md",
-    "linux/PHP버전 업그레이드.md",
     "linux/방화벽.md",
     "2026-10-22.md",
     "무제.canvas",
