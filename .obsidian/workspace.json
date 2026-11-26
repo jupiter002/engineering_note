@@ -11,14 +11,14 @@
             "id": "dd9a49f4316f6262",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "linux/okta서버 장애 대응 및 SSH키 로그인 설정.md",
-                "mode": "source",
-                "source": false
+                "aFile": ".gitignore",
+                "bFile": ".gitignore",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "okta서버 장애 대응 및 SSH키 로그인 설정"
+              "icon": "diff",
+              "title": "Diff: .gitignore  (Working Tree)"
             }
           }
         ]
@@ -184,11 +184,16 @@
   },
   "active": "dd9a49f4316f6262",
   "lastOpenFiles": [
+    "linux/okta서버 장애 대응 및 SSH키 로그인 설정.md",
+    "노션/데이터베이스.md",
+    "노션",
+    "네트워크 드라이브/Claude Code 네트워크 드라이브 접근 문제 해결.md",
+    "git/잘못 커밋된 파일 제거.md",
+    "git",
     "linux/PHP버전 업그레이드.md",
     "2026-10-28-chmod-000-opcache.md",
     "무제 1.canvas",
     "2026-11-15.md",
-    "linux/okta서버 장애 대응 및 SSH키 로그인 설정.md",
     "phpmyadmin.md",
     "Tomcat 운영.md",
     "SSH 키 관리.md",
@@ -221,13 +226,8 @@
     "laravel/설치 및 환경설정.md",
     "spring/HTTP 응답.md",
     "spring/어노테이션.md",
-    "spring/개념.md",
-    "spring/Ser.md",
-    "spring/DAO.md",
     "무제 1.base",
     "spring/이미지/Pasted image 20251104170251.png",
-    "spring/이미지",
-    "디자인패턴",
     "docker/이미지/Pasted image 20251031124336.png",
     "영카트/이미지/Pasted image 20251027154023.png",
     "자바스크립트/이미지/Pasted image 20250703083132.png",
